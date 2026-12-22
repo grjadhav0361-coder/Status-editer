@@ -1,8 +1,4 @@
-# ==================== 1. AUTO SETUP (SAB KUCH EK SAATH) ====================
-!apt-get update -qq && apt-get install -y -qq ffmpeg fonts-lohit-deva fonts-dejavu-core fontconfig curl unzip
-!fc-cache -f
-!test -f /root/.deno/bin/deno || (curl -fsSL https://deno.land/install.sh | sh -s -- -y)
-!pip install -q -U "yt-dlp[default]" faster-whisper google-genai gradio pydantic
+# ==================== 1. AUTO SETUP (SAB KUCH EK SAATH) ===================
 
 # ==================== 2. IMPORTS & CONFIGURATION ====================
 import os
