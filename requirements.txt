@@ -1,0 +1,5 @@
+gradio
+pydantic
+faster-whisper
+google-genai
+yt-dlp[default]
