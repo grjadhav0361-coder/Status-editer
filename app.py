@@ -23,10 +23,10 @@ def load_whisper_model(force_cpu=False):
         try:
             import torch
             if torch.cuda.is_available():
-                return WhisperModel("small", device="cuda", compute_type="float16"), "cuda"
+                return WhisperModel("tiny", device="cuda", compute_type="float16"), "cuda"
         except Exception:
             pass
-    return WhisperModel("small", device="cpu", compute_type="int8"), "cpu"
+    return WhisperModel("tiny", device="cpu", compute_type="int8"), "cpu"
 
 print("⏳ Whisper AI load ho raha hai...")
 whisper_model, whisper_device = load_whisper_model()
