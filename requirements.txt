@@ -1,5 +1,5 @@
 gradio
-pydantic
-faster-whisper
 google-genai
-yt-dlp[default]
+pydantic
+yt-dlp[default,deno]
+
